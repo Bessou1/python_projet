@@ -1,0 +1,12 @@
+[
+    {
+        "site": "https://www.youtube.com/",
+        "username": "paul",
+        "password": "1234"
+    },
+    {
+        "site": "https://uist-ci.com/",
+        "username": "Eve",
+        "password": "Eve123"
+    }
+]
