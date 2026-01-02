@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 [
     {
         "site": "https://www.youtube.com/",
@@ -9,4 +10,17 @@
         "username": "Eve",
         "password": "Eve123"
     }
+=======
+[
+    {
+        "site": "https://www.youtube.com/",
+        "username": "paul",
+        "password": "1234"
+    },
+    {
+        "site": "https://uist-ci.com/",
+        "username": "Eve",
+        "password": "Eve123"
+    }
+>>>>>>> 8ba5f783054275b8d7af2bb366d4ca36a3a4fbe3
 ]
