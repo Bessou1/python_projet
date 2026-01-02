@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 import json
 import os
 
@@ -34,7 +33,6 @@ def get_account(site):
         if acc["site"].lower() == site.lower():
             return acc
     return None
-=======
 import json
 import os
 
@@ -70,4 +68,3 @@ def get_account(site):
         if acc["site"].lower() == site.lower():
             return acc
     return None
->>>>>>> 8ba5f783054275b8d7af2bb366d4ca36a3a4fbe3
